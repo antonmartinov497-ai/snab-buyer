@@ -1,0 +1,175 @@
+[
+  {
+    "number": "853947",
+    "items": [
+      {
+        "id": 1,
+        "modelId": 9,
+        "clientName": "Клапан обратный DN110",
+        "quantity": 2,
+        "unit": "шт."
+      },
+      {
+        "id": 2,
+        "modelId": 6,
+        "clientName": "Муфта DN110",
+        "quantity": 4,
+        "unit": "шт.",
+        "supplierName": "Муфта ПВХ соединительная для наружной канализации DN110",
+        "supplierSku": "DEMO-006",
+        "unitPriceKopecks": 26500,
+        "shippingEta": "2-3 рабочих дня после оплаты"
+      },
+      {
+        "id": 3,
+        "modelId": 3,
+        "clientName": "Отвод DN110 45°",
+        "quantity": 6,
+        "unit": "шт.",
+        "supplierName": "Отвод ПВХ для наружной канализации DN110, 45°",
+        "supplierSku": "DEMO-003",
+        "unitPriceKopecks": 41000,
+        "shippingEta": "2-3 рабочих дня после оплаты"
+      },
+      {
+        "id": 4,
+        "modelId": 7,
+        "clientName": "Заглушка DN110",
+        "quantity": 2,
+        "unit": "шт.",
+        "supplierName": "Заглушка ПВХ для наружной канализации DN110",
+        "supplierSku": "DEMO-007",
+        "unitPriceKopecks": 19000,
+        "shippingEta": "2-3 рабочих дня после оплаты"
+      }
+    ],
+    "choice": {
+      "itemId": 1,
+      "options": [
+        {
+          "supplierName": "Клапан обратный DN110 с ревизионной крышкой",
+          "supplierSku": "OK-110-R",
+          "modelId": 11,
+          "unitPriceKopecks": 745000,
+          "shippingEta": "5-7 рабочих дней после оплаты"
+        },
+        {
+          "supplierName": "Клапан обратный DN110 с ручным затвором",
+          "supplierSku": "OK-110-Z",
+          "modelId": 9,
+          "unitPriceKopecks": 862100,
+          "shippingEta": "2-3 рабочих дня после оплаты"
+        }
+      ]
+    },
+    "documents": [
+      {
+        "number": "СН-853947-1",
+        "filename": "invoice-853947-1.pdf",
+        "totalKopecks": 1880000,
+        "sku": "OK-110-R"
+      },
+      {
+        "number": "СН-853947-2",
+        "filename": "invoice-853947-2.pdf",
+        "totalKopecks": 2114200,
+        "sku": "OK-110-Z"
+      }
+    ]
+  },
+  {
+    "number": "853952",
+    "items": [
+      {
+        "id": 1,
+        "modelId": 8,
+        "clientName": "Труба DN160, 3 м",
+        "quantity": 12,
+        "unit": "шт."
+      },
+      {
+        "id": 2,
+        "modelId": 10,
+        "clientName": "Тройник DN160/110 45°",
+        "quantity": 6,
+        "unit": "шт."
+      },
+      {
+        "id": 3,
+        "modelId": 6,
+        "clientName": "Муфта DN110",
+        "quantity": 12,
+        "unit": "шт."
+      }
+    ]
+  },
+  {
+    "number": "853910",
+    "items": [
+      {
+        "id": 1,
+        "modelId": 1,
+        "clientName": "Труба НПВХ для наружной канализации SN4 Ду110, 3 м",
+        "quantity": 4,
+        "unit": "шт.",
+        "supplierName": "Труба ПВХ Sinikon DN110×3,2 SN4, 3000 мм",
+        "supplierSku": "DEMO-001",
+        "unitPriceKopecks": 203800,
+        "shippingEta": "2-3 рабочих дня после оплаты"
+      },
+      {
+        "id": 2,
+        "modelId": 5,
+        "clientName": "Тройник DN110 45°",
+        "quantity": 2,
+        "unit": "шт.",
+        "supplierName": "Тройник ПВХ для наружной канализации DN110, 45°",
+        "supplierSku": "DEMO-005",
+        "unitPriceKopecks": 98000,
+        "shippingEta": "2-3 рабочих дня после оплаты"
+      },
+      {
+        "id": 3,
+        "modelId": 4,
+        "clientName": "Отвод DN110 87°",
+        "quantity": 6,
+        "unit": "шт.",
+        "supplierName": "Отвод ПВХ для наружной канализации DN110, 87°",
+        "supplierSku": "DEMO-004",
+        "unitPriceKopecks": 45500,
+        "shippingEta": "2-3 рабочих дня после оплаты"
+      },
+      {
+        "id": 4,
+        "modelId": 6,
+        "clientName": "Муфта DN110",
+        "quantity": 8,
+        "unit": "шт.",
+        "supplierName": "Муфта ПВХ соединительная для наружной канализации DN110",
+        "supplierSku": "DEMO-006",
+        "unitPriceKopecks": 26500,
+        "shippingEta": "2-3 рабочих дня после оплаты"
+      },
+      {
+        "id": 5,
+        "modelId": 8,
+        "clientName": "Труба DN160, 3 м",
+        "quantity": 2,
+        "unit": "шт.",
+        "supplierName": "Труба ПВХ для наружной канализации DN160 SN4, 3000 мм",
+        "supplierSku": "DEMO-008",
+        "unitPriceKopecks": 487000,
+        "shippingEta": "5-7 рабочих дней после оплаты"
+      }
+    ],
+    "approvedOn": "2026-12-15",
+    "paidOn": "2026-12-16",
+    "documents": [
+      {
+        "number": "СН-853910",
+        "filename": "invoice-853910.pdf",
+        "totalKopecks": 2470200
+      }
+    ]
+  }
+]
