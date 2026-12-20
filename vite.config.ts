@@ -21,7 +21,7 @@ function compressedAssets(): Plugin {
 }
 
 export default defineConfig(({ mode }) => ({
-  plugins: [react(), mode === 'offline' ? viteSingleFile() : compressedAssets()],
+  plugins: [react(), mode === 'offline' && viteSingleFile(), mode === 'production' && compressedAssets()],
   base: './',
   server: {
     proxy: { '/api': 'http://127.0.0.1:8080' },
@@ -31,6 +31,7 @@ export default defineConfig(({ mode }) => ({
     mode === 'offline'
       ? { outDir: 'offline' }
       : {
+          outDir: mode === 'pages' ? 'pages' : 'dist',
           assetsInlineLimit: 0,
           rollupOptions: {
             output: {

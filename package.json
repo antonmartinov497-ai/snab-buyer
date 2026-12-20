@@ -11,6 +11,7 @@
     "demo": "vite --mode offline",
     "offline": "tsc --noEmit && vite build --mode offline",
     "build": "tsc --noEmit && vite build",
+    "build:pages": "tsc --noEmit && vite build --mode pages",
     "preview": "vite preview",
     "test": "node --test tests/order.test.mjs",
     "test:api": "node --test tests/api.test.mjs",
