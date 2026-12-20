@@ -3,10 +3,10 @@ import extras from '../data/extra-orders.json'
 import type { Item, OrderView, Snapshot } from './order'
 import type { Change } from './api'
 
-// Для одного HTML без сети. Обычная сборка получает заявки и счёт с сервера.
+// На GitHub Pages PDF загружается по клику. В автономном файле Vite встраивает его в HTML.
 const files = import.meta.glob('../data/*.pdf', {
   eager: true,
-  query: '?inline',
+  query: '?url',
   import: 'default',
 }) as Record<string, string>
 const fileUrl = (file: string) => files['../data/' + file]
@@ -87,6 +87,7 @@ export function previewOrders(): Snapshot[] {
 }
 
 export function changePreview(view: OrderView, change: Change) {
+  if (read(view.number).revision > view.revision) return null
   const row = extras.find((o) => o.number === view.number)!
   const state = {
     revision: view.revision + 1,

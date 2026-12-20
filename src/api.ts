@@ -3,8 +3,10 @@ import { getView, type Snapshot, type OrderView } from './order'
 export type Change = { action: 'choice'; sku: string } | { action: 'approve' | 'reopen' }
 export class StaleOrder extends Error {}
 
+const useLocalData = import.meta.env.MODE === 'offline' || import.meta.env.MODE === 'pages'
+
 export async function loadOrders() {
-  if (import.meta.env.MODE === 'offline') {
+  if (useLocalData) {
     const { previewOrders } = await import('./preview')
     return previewOrders().map(getView)
   }
@@ -15,9 +17,11 @@ export async function loadOrders() {
 }
 
 export async function updateOrder(view: OrderView, change: Change) {
-  if (import.meta.env.MODE === 'offline') {
+  if (useLocalData) {
     const { changePreview } = await import('./preview')
-    return getView(changePreview(view, change))
+    const next = changePreview(view, change)
+    if (!next) throw new StaleOrder('Заявка изменилась в другой вкладке. Обновите данные.')
+    return getView(next)
   }
   const { number, revision } = view
   const path = '/api/orders/' + encodeURIComponent(number) + '/' + change.action
